@@ -1,0 +1,44 @@
+{
+  "dev": {
+    "sentences_total": 298,
+    "sentences_aligned": 275,
+    "phen:kanji_noun": 826,
+    "sentences_partial": 23,
+    "phen:single_kanji": 368,
+    "phen:okuri_verb_adj": 264,
+    "phen:kanji_other": 24,
+    "phen:katakana": 133,
+    "phen:kanji_verb_stem": 6,
+    "skipped_reading_mismatch": 20,
+    "phen:proper_noun": 31,
+    "extracted_total": 1652
+  },
+  "legacy_v1": {
+    "sentences_total": 200,
+    "sentences_aligned": 195,
+    "phen:kanji_noun": 642,
+    "phen:single_kanji": 215,
+    "skipped_reading_mismatch": 28,
+    "phen:okuri_verb_adj": 150,
+    "phen:proper_noun": 21,
+    "phen:kanji_other": 11,
+    "phen:katakana": 127,
+    "sentences_partial": 5,
+    "phen:kanji_verb_stem": 6,
+    "extracted_total": 1172
+  },
+  "test": {
+    "sentences_total": 130,
+    "sentences_aligned": 120,
+    "phen:kanji_noun": 371,
+    "phen:katakana": 74,
+    "phen:kanji_verb_stem": 6,
+    "phen:okuri_verb_adj": 110,
+    "phen:single_kanji": 155,
+    "skipped_reading_mismatch": 15,
+    "phen:kanji_other": 12,
+    "sentences_partial": 10,
+    "phen:proper_noun": 20,
+    "extracted_total": 748
+  }
+}
